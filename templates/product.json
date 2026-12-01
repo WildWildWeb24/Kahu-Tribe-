@@ -301,37 +301,10 @@
                         "padding-inline-end": 0
                       },
                       "blocks": {}
-                    },
-                    "kd_tax": {
-                      "type": "text",
-                      "name": "Tax note",
-                      "settings": {
-                        "text": "<p>Price inclusive<br>of all taxes.</p>",
-                        "width": "fit-content",
-                        "max_width": "none",
-                        "alignment": "right",
-                        "type_preset": "custom",
-                        "font": "var(--font-body--family)",
-                        "font_size": "0.75rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "pretty",
-                        "text_color": "",
-                        "background": false,
-                        "background_color": "#00000026",
-                        "corner_radius": 0,
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
                     }
                   },
                   "block_order": [
-                    "kd_price",
-                    "kd_tax"
+                    "kd_price"
                   ]
                 }
               },
@@ -1018,7 +991,7 @@
         "h_title_eng": {
           "type": "h_title",
           "settings": {
-            "text": "Engineered for something",
+            "text": "Made for life around water",
             "size": "md",
             "tag": "h2",
             "column": "left"
@@ -1027,7 +1000,7 @@
         "h_text_eng": {
           "type": "h_text",
           "settings": {
-            "text": "<p>Our microfiber suede fabric is engineered to perform all the features below.</p>",
+            "text": "<p>Soft suede microfiber made from recycled plastic bottles, ready for every swim, surf and sandy afternoon.</p>",
             "max_width": 640,
             "space_above_desktop": 16,
             "space_above_mobile": 12,
@@ -1188,6 +1161,44 @@
             "title": "Soft feel",
             "title_icon": "shopify://shop_images/1.webp",
             "title_icon_width": 28,
+            "text": "<p>Velvety suede microfiber that feels gentle on salty, sun-warmed skin, and stays soft wash after wash.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "cream",
+            "button_position": "inside",
+            "button_full": false
+          }
+        },
+        "col_change": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/soft_feel.webp",
+            "alt": "",
+            "ratio": "inherit",
+            "link": "",
+            "link_new_tab": false,
+            "post_type": "none",
+            "overlay": 0,
+            "overlay_style": "bottom",
+            "sticker_width": 35,
+            "sticker_position": "top-right",
+            "sticker_rotate": 0,
+            "in_logo_width": 40,
+            "in_title": "",
+            "in_title_position": "below_image",
+            "in_title_color": "inherit",
+            "in_title_align": "left",
+            "in_title_size": 40,
+            "in_divider": "straight",
+            "in_divider_height": 44,
+            "in_divider_thickness": 1,
+            "in_divider_gap": 12,
+            "in_text": "",
+            "in_position": "split",
+            "in_color": "cream",
+            "title": "Change anywhere",
+            "title_icon": "shopify://shop_images/1.webp",
+            "title_icon_width": 28,
             "text": "<p>Relaxed poncho fit gives you privacy anywhere. Change comfortably at the beach, pool, or on the road.</p>",
             "button_label": "",
             "button_link": "",
@@ -1204,11 +1215,12 @@
         "col_absorbent",
         "col_sand",
         "col_quickdry",
-        "col_soft"
+        "col_soft",
+        "col_change"
       ],
-      "name": "Engineered",
+      "name": "Made for life around water",
       "settings": {
-        "columns_desktop": 4,
+        "columns_desktop": 5,
         "columns_mobile": "1",
         "mobile_layout": "slider",
         "slider_arrows": true,
