@@ -60,6 +60,7 @@
           "blocks": {
             "badge_recycled": {
               "type": "_kahu-media-badge",
+              "disabled": true,
               "settings": {
                 "image": "shopify://shop_images/recycle.webp",
                 "text_source": "custom",
@@ -84,6 +85,7 @@
             },
             "badge_bag": {
               "type": "_kahu-media-badge",
+              "disabled": true,
               "settings": {
                 "image": "shopify://shop_images/carry_bag.webp",
                 "text_source": "custom",
@@ -107,6 +109,7 @@
             },
             "badge_size": {
               "type": "_kahu-media-badge",
+              "disabled": true,
               "settings": {
                 "image": "shopify://shop_images/logo-unit.svg",
                 "text_source": "size",
@@ -324,6 +327,7 @@
             "kd_bullets": {
               "type": "text",
               "name": "Feature bullets",
+              "disabled": true,
               "settings": {
                 "text": "<p>• <strong>All in one Poncho &amp; Towel:</strong> Wear it for warmth, privacy, and easy changing, or lay it flat and use it like a beach towel to sit, stretch, or relax by the water.</p><p>• <strong>Quick Dry:</strong> Suede microfiber dries up to three times faster than a cotton towel, so it's ready to pack again by the time you are.</p><p>• <strong>Comfortable Fit:</strong> A relaxed poncho silhouette with a hood and snap-button sides offers easy movement, coverage, and comfort in and out of the water.</p><p>• <strong>FREE Matching Bag:</strong> Designed to pack down small and fit neatly into its matching drawstring bag, making it ideal for travel, road trips, and long beach days.</p>",
                 "width": "100%",
@@ -349,6 +353,7 @@
             },
             "kd_divider_1": {
               "type": "_divider",
+              "disabled": true,
               "settings": {
                 "thickness": 1,
                 "corner_radius": "square",
@@ -361,6 +366,7 @@
             },
             "kd_print_picker": {
               "type": "kahu-print-picker",
+              "disabled": true,
               "settings": {
                 "label": "Choose your print",
                 "pool": "shop-all",
@@ -388,6 +394,7 @@
             },
             "kd_divider_print": {
               "type": "_divider",
+              "disabled": true,
               "settings": {
                 "thickness": 1,
                 "corner_radius": "square",
@@ -400,20 +407,30 @@
             },
             "kd_size_picker": {
               "type": "kahu-size-picker",
+              "disabled": true,
               "settings": {
                 "label": "Choose your size",
                 "pool": "shop-all",
                 "guide_label": "Size guide",
+                "guide_mode": "popup",
                 "guide_link": "/blogs/news/poncho-size-guide",
                 "hide_missing": false,
-                "guide_mode": "popup",
+                "sg_title": "Size guide",
+                "sg_text": "<p>Every Kahu is cut from the same quick-dry suede microfiber, just sized for different bodies. Pick by height: if you're between sizes or want room to change underneath, go one up.</p>",
                 "sg_logo": "shopify://shop_images/logo-unit.svg",
+                "sg_max_best": "Best for|6ft & above",
+                "sg_max_dim": "H = 120cm|W = 90cm",
+                "sg_regular_best": "Best for|4.5ft till 6ft",
+                "sg_regular_dim": "H = 110cm|W = 80cm",
+                "sg_mini_best": "Best for|3ft till 4.5ft",
+                "sg_mini_dim": "H = 75cm|W = 75cm",
                 "sg_photo": "shopify://shop_images/Regular.webp"
               },
               "blocks": {}
             },
             "kd_divider_size": {
               "type": "_divider",
+              "disabled": true,
               "settings": {
                 "thickness": 1,
                 "corner_radius": "square",
@@ -427,6 +444,7 @@
             "kd_family": {
               "type": "text",
               "name": "Family and team packs",
+              "disabled": true,
               "settings": {
                 "text": "<h3>Family &amp; Team Packs</h3><p>We also have specific discounts on <a href=\"/pages/wholesale-enquires\">Pack of 3</a>, <a href=\"/pages/wholesale-enquires\">Pack of 4</a>, <a href=\"/pages/wholesale-enquires\">Pack of 5</a> and <a href=\"/pages/wholesale-enquires\">wholesale prices</a> on larger orders.</p>",
                 "width": "100%",
