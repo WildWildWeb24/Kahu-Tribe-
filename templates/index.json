@@ -15,7 +15,7 @@
         "sticker_kahu": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/blue_fiday_logo.webp",
+            "image": "shopify://shop_images/golden_hour.webp",
             "alt": "See you at Golden Hour",
             "link": "",
             "width_desktop": 153,
@@ -258,6 +258,7 @@
         "tile_bf_6",
         "button_bf"
       ],
+      "disabled": true,
       "name": "Kahu columns",
       "settings": {
         "columns_desktop": 3,
