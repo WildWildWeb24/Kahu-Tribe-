@@ -201,6 +201,9 @@
           ]
         }
       },
+      "custom_css": [
+        ".product-grid-container .card-gallery {--gallery-aspect-ratio: 1 / 1 !important;}"
+      ],
       "settings": {
         "layout_type": "grid",
         "product_card_size": "medium",
