@@ -1,0 +1,138 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "background_color": "",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "kahu_section_header_9DHfJ7": {
+      "type": "kahu-section-header",
+      "blocks": {
+        "title_ptjxLE": {
+          "type": "title",
+          "settings": {
+            "text": "Return & Refund Policy",
+            "size": "md",
+            "tag": "h2",
+            "column": "left"
+          }
+        },
+        "divider_mApFhR": {
+          "type": "divider",
+          "settings": {
+            "color": "current",
+            "color_custom": "#031426",
+            "thickness": 1,
+            "space_desktop": 24,
+            "space_mobile": 20
+          }
+        }
+      },
+      "block_order": [
+        "title_ptjxLE",
+        "divider_mApFhR"
+      ],
+      "name": "Kahu section header",
+      "settings": {
+        "layout": "split",
+        "full_width": false,
+        "right_align": "end",
+        "bg_color": "cream",
+        "bg_color_custom": "#f3efe5",
+        "text_color": "navy",
+        "text_color_custom": "#031426",
+        "desktop_padding_top": 26,
+        "desktop_padding_bottom": 36,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_padding_top": 24,
+        "mobile_padding_bottom": 24,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0
+      }
+    },
+    "section_hpNHDY": {
+      "type": "section",
+      "blocks": {
+        "text_8LYWKH": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>We accept returns and exchanges on retail orders within the U.S. only.<br/>Clearance items and wholesale orders are not eligible for return or exchange.</p><h6>RETURN WINDOW</h6><p>All return requests must be submitted within 30 days of delivery and are subject to approval. Items must be returned in original, resalable condition with tags attached.</p><h6>ACCEPTED REASONS FOR RETURNS/EXCHANGES/REFUNDS</h6><p><strong>1. Received the Wrong Item</strong><br/>Mistakes happen! If you received an incorrect item, please upload a photo via the return form. Once confirmed, we’ll send you the correct item at no cost.</p><p><strong>2. Received a Damaged or Faulty Item</strong><br/>We prioritize quality, but if you receive a damaged product, upload a photo through the return form. Once confirmed, we’ll send a replacement 100% free of charge.</p><p>If you prefer not to receive a replacement, a full refund (excluding shipping) can be issued once the item is returned and inspected.</p><h6>WE DO NOT ACCEPT RETURNS IF:</h6><ul><li>The item is worn, washed, or altered</li><li>The item has no original tags</li><li>The item has a strong odor</li><li>The product differs from its original condition</li><li>The item was a custom order</li></ul><h6>REFUNDS</h6><p>If you choose not to exchange, we can offer a full refund of the item cost (excluding shipping).<br/>Refunds are processed after inspection of the returned item. Items not returned in resalable condition may be subject to restocking fees or denied refunds.</p><h6>SHIPPING COSTS</h6><ul><li>Customers are responsible for return shipping costs.</li><li>Please retain tracking info—Kahu Tribe is not responsible for returns lost in transit.</li><li>For exchanges, we cover ground shipping of the replacement item once we receive the original.</li><li>Customers are responsible for additional shipping charges such as second exchanges or expedited delivery.</li></ul><p>We’re a small business fueled by customer satisfaction and community love. We strive to make every experience amazing, but if something goes wrong, we truly appreciate your kindness and patience as we make it right.</p><p><strong>Need help?</strong><br/>Email us at: <a href=\"mailto:contact@kahutribe.com\">contact@kahutribe.com</a></p>",
+            "width": "fit-content",
+            "max_width": "none",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_8LYWKH"
+      ],
+      "name": "t:names.rich_text_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 0,
+        "section_width": "page-width",
+        "section_height": "small",
+        "section_height_custom": 50,
+        "background_media": "none",
+        "background_color": "",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_color": "",
+        "border_radius": 0,
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "kahu_section_header_9DHfJ7",
+    "section_hpNHDY"
+  ]
+}
