@@ -17,7 +17,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "All America free shipping on orders over $99",
+            "text": "Free U.S. Shipping to All 50 States on Orders Over $99",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
@@ -31,7 +31,7 @@
         "announcement_kahu_line2": {
           "type": "_announcement",
           "settings": {
-            "text": "Free-flowing days start here · Made for life around water",
+            "text": "Worldwide Shipping | Shop in Your Local Currency | Import Duties, VAT, GST & Local Taxes Included",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
