@@ -70,7 +70,7 @@
         "button_kahu": {
           "type": "button",
           "settings": {
-            "label": "Season of savings",
+            "label": "Season of Savings",
             "link": "shopify://collections/all",
             "new_tab": false,
             "style": "cream",
