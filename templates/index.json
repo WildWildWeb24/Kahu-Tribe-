@@ -70,7 +70,7 @@
         "button_kahu": {
           "type": "button",
           "settings": {
-            "label": "Shop Blue Friday",
+            "label": "Season of savings",
             "link": "shopify://collections/all",
             "new_tab": false,
             "style": "cream",
